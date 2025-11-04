@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Дополнительные мелочи под Tailwind */
+html, body, #root { height: 100%; }
+body { @apply bg-slate-900 text-slate-100; }
+.card { @apply bg-slate-800/60 backdrop-blur border border-slate-700 rounded-xl shadow; }
+.btn-primary { @apply inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-600 text-white shadow; }
+.btn-ghost { @apply inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-transparent hover:bg-slate-800 border border-slate-700; }
+.btn-danger { @apply inline-flex items-center gap-2 px-2 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white; }
+
